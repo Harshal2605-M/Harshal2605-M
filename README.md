@@ -20,12 +20,12 @@ class HarshalMahajan:
         self.name        = "Harshal Sambhaji Mahajan"
         self.role        = "AI & Data Science Engineering Student (BE)"
         self.college     = "PVGCOET, Pune"
-        self.focus       = ["Machine Learning", "Deep Learning", "AI Automation",
-                            "Cloud AI", "Data Pipelines"]
+        self.focus       = ["Machine Learning", "Generative AI", "AI Automation",
+                            "Cloud AI", "Data Pipelines", "DSA"]
         self.experience  = ["AI Automation Intern @ CloudinnTech",
                             "AI Intern @ Infosys Springboard"]
         self.currently   = "Building AI automation workflows with n8n + LLMs"
-        self.learning    = ["AI Engineering", "Scalable Data Pipelines", "LLMOps"]
+        self.learning    = ["AI Engineering", "Scalable Data Pipelines", "LLM's"]
         self.goal        = "Build impactful AI products that solve real-world problems"
         self.fun_fact    = "I automate things so I can focus on building more things 🤖"
 
